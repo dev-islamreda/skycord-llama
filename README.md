@@ -1,1 +1,1 @@
-# egy-llama
+# Skycord Llama
